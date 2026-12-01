@@ -4,6 +4,8 @@
 
 Ce dépôt contient **uniquement la couche base de données** (SQLite) de l'application : le schéma SQL, le script d'initialisation et la documentation associée.
 
+Projet réalisé par @aymericbeluze (Aymeric Beluze), @TezcatDev (Lucas Vignaud) et @Dilou04 (Dylan Primard).
+
 ---
 
 ## 📑 Sommaire
